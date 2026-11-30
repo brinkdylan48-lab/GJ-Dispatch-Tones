@@ -1,0 +1,18 @@
+﻿File,Tone label,Suggested target,Purpose,Suggested hex colour,Duration (seconds)
+01_Routine_Dispatch.wav,Routine dispatch,All units,Normal call assignment,#4275B9,0.83
+02_Priority_Dispatch.wav,Priority dispatch,All units,Urgent response,#E49B28,1.45
+03_Emergency_Dispatch.wav,Emergency dispatch,All units,Immediate emergency response,#D33131,2.29
+04_JMPD_Police.wav,JMPD police dispatch,JMPD,Police call assignment,#2455A4,1.78
+05_Traffic_Services.wav,Traffic services dispatch,Traffic Services,Traffic and road incidents,#D97D22,1.53
+06_JMTP_Transport_Police.wav,JMTP transport police,JMTP,Public transport policing,#237E82,1.74
+07_JMFR_Fire_Rescue.wav,Fire and rescue dispatch,JMFR,Fire and rescue turnout,#D14436,2.54
+08_GJEMS_Medical.wav,Medical dispatch,GJEMS,Medical response,#26966D,2.31
+09_CIPG_Specialist.wav,CIPG dispatch,CIPG,Specialist group callout,#514D90,1.46
+10_SWAT_Callout.wav,SWAT callout,SWAT Division,Specialist tactical callout,#555B64,2.0
+11_Officer_Assistance.wav,Officer assistance,Police units,Request for immediate assistance,#D94535,2.02
+12_Emergency_Traffic_Only.wav,Emergency traffic only,All units,Restrict routine radio traffic,#B42B3F,1.81
+13_All_Call.wav,All-call alert,All agencies,Multi-agency broadcast,#9A62C4,2.1
+14_All_Clear.wav,All clear,All units,End emergency radio restriction,#687D87,1.55
+15_Bylaw_Enforcement.wav,By-law enforcement,By-law Enforcement,Municipal enforcement calls,#53764C,1.52
+16_Aviation_Marine.wav,Aviation and marine dispatch,AMU,Aviation and marine callout,#398BB5,1.92
+17_Disaster_Response.wav,Disaster response,Disaster Response Unit,Major incident activation,#AD5638,3.48
